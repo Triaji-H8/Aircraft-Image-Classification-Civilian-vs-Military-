@@ -1,0 +1,3 @@
+1. URL Dataset: https://drive.google.com/drive/folders/1CGmVwJqJ3bVaydhUfouQdDJGW4Q8EyRn?usp=sharing
+2. URL Model (filename "epoch_18.keras"): https://drive.google.com/drive/folders/1A15z56-WU0cdpE5CS6BbI8mUoj_snFsT?usp=sharing
+3. URL Deployment: https://huggingface.co/spaces/BesottenJenny/aircraft-image-classification
