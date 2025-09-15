@@ -46,7 +46,7 @@ Prediction:
    ```bash
    git clone https://github.com/<your-username>/<repo-name>.git
    ```
-2. Open `P2G7_zhaky_baridwan_triaji_inference.ipynb`
+2. Open `notebook.ipynb`
 3. Load the trained model `epoch_18.keras`
 4. Run inference on your own aircraft images
 
